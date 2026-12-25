@@ -6,7 +6,7 @@
 // send /Name/rest?q#h to /name/rest?q#h. Only the first segment changes.
 (function () {
   // Renamed repos: first segment old name -> new name.
-  var RENAMED = { freehands: 'sensei', bulgeland: 'flatlandz' };
+  var RENAMED = { freehands: 'sensei', bulgeland: 'flatlandz', jawz: 'amity-island' };
   var p = location.pathname, m = p.match(/^\/([^\/]+)(.*)$/);
   if (!m) return;
   var seg = m[1].toLowerCase(), to = RENAMED[seg] || seg;
